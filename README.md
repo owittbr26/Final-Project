@@ -1,2 +1,3 @@
-# Final-Project
-This is the Final Project Codebook for my GEOG 4670/6670 Class.
+# Introduction
+The following is as stated in the codebook itself. 
+This tributary of the Agency's overall study in determining how much of the State of Michigan's population is at risk of exposure to sites threatening human health will consider such through a lens of the effects of flooding and industrial (currently in use or abandoned) waste sites that pose an environmental risk within the state. The two such sites that will be considered include Waste Sites that pose a risk of PFAS contamination, and Orphaned/Abandoned Oil & Gas Wells. The estimated budget for eventual cleanup of sites within counties where the eventual environmental risk score is especially high is around $10 million per "high value county", with an estimated $2 million drop off in cost per decreasing value range.
